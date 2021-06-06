@@ -34,3 +34,7 @@ Here we'll describe the main functionality from the customer side - football fan
 ### Cancellation
 - Cancellation should be monitored and supervised according to an algorithm
   - The algorithm hasn't been decided yet
+
+### Confirmation
+- A notification will be send in the game day for second approval
+  - Once the customer has approved for the second time, his arriving is considered as sure

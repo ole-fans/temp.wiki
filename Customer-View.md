@@ -21,6 +21,7 @@ Here we'll describe the main functionality from the customer side - football fan
 ### Game Registration
 - Select favorite team (if possible)
 - Select people amount
+  - The chosen bar will be decided upon spare space and requested people amount
 - Register button
 - Upon registration the customer will get a notification
   - Approval - If there are enough customers registered to the game

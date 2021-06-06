@@ -9,7 +9,7 @@ Here we'll describe the main functionality from the customer side - football fan
 - View games according to:
   - The customer preferences
   - The customer location
-- Each game should include the following details
+- Each game should include the following details:
   - 1st Team VS 2nd Team
   - Date
   - Region
